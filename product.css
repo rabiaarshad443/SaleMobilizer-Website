@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding-top: 80px;
+  background-color: #fff; 
+}
+
+.navbar-bg {
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo-img {
+  width: 80px;
+}
+
+.nav-link:hover {
+  color: #0ea5e9 !important;
+}
