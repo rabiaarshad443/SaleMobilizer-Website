@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Tagesschrift&display=swap');
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -6,12 +8,12 @@
 
 body {
   padding-top: 80px;
-  background-color: #fff; 
+  background-color: #fff;
 }
 
 .navbar-bg {
   background-color: white !important;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
 }
 
 .logo-img {
@@ -22,30 +24,36 @@ body {
   color: #0ea5e9 !important;
 }
 
-  .card {
-        border-radius: 10px;
-    }
-    .card-body{
-      width: 100%;
-    }
-    .border-top-secondary {
-        border-top-color: grey !important;
-    }
-    .border-top-primary {
-        border-top-color: rgba(0, 0, 255, 0.683) !important;
-    }
-    
-    .btn-green{
-      margin-top: 80px;
-    }
-    .dollar{
-      margin-left: 100px;
-    }
-    .feature-compare {
-    padding-top: 1.5rem;
-  }
-  
-  .footer-section h3 {
+.card {
+  border-radius: 10px;
+}
+
+.card-body {
+  width: 100%;
+  height: 400px;
+}
+
+.border-top-secondary {
+  border-top-color: grey !important;
+}
+
+.border-top-primary {
+  border-top-color: rgba(0, 0, 255, 0.683) !important;
+}
+
+.btn-green {
+  margin-top: 10px;
+}
+
+.dollar {
+  margin-left: 100px;
+}
+
+.feature-compare {
+  padding-top: 1.5rem;
+}
+
+.footer-section h3 {
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
     'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
   margin-bottom: 10px;
@@ -98,23 +106,16 @@ body {
   background-color: rgba(128, 128, 128, 0.123);
 }
 
-
 @media (min-width: 768px) {
-    .row > .col-md-4 > .d-flex {
-      max-width: 320px;
-      margin-left: auto;
-    }
+  .row > .col-md-4 > .d-flex {
+    max-width: 320px;
+    margin-left: auto;
   }
-  
-  @media (max-width: 767px) {
-    .row > .col-md-4 > .d-flex {
-      justify-content: space-around !important;
-      width: 100%;
-    }
+}
+
+@media (max-width: 767px) {
+  .row > .col-md-4 > .d-flex {
+    justify-content: space-around !important;
+    width: 100%;
   }
-
-
-   
-/* 
-    //tabs
-    //towel */
+}
