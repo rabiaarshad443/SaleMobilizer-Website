@@ -1,0 +1,274 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Tagesschrift&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding-top: 80px;
+  background-color: #fff; 
+}
+
+.navbar-bg {
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo-img {
+  width: 80px;
+}
+
+.nav-link:hover {
+  color: #0ea5e9 !important;
+}
+
+.advantage-section-main {
+  background-color: rgba(135, 207, 235, 0.1);
+}
+
+.advantage-text,
+.about-sale h1,
+ul li {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.features-text {
+  font-size: 14px;
+  color: rgb(51 65 85);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+               'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.Explore-Feature a{
+  display: inline-flex; 
+  align-items: center;
+  gap: 6px;
+  letter-spacing: .15rem;
+  border: 1px solid rgba(128, 128, 128, 0.333);
+  border-radius: 30px;
+  padding: 10px 16px;
+  text-decoration: none;
+  color: black;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-size: 14px;
+}
+
+.Explore-Feature a:hover{
+  background-color: rgba(128, 128, 128, 0.097);
+}
+
+.carousel-head{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 30px;
+}
+
+#carouselExampleControls {
+  overflow: hidden;
+}
+
+.carousel-item {
+  transition: transform 0.6s ease-in-out;
+}
+
+.card-slider {
+  height: 260px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.carousel-img-container {
+  height: 220px;
+  overflow: hidden;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-size: 100% 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 50%;
+}
+
+.carousel-control-prev {
+  left: -50px;
+}
+
+.carousel-control-next {
+  right: -50px;
+}
+
+.custom-arrow {
+  filter: invert(1);
+}
+
+.col-12,
+.col-sm-4,
+.col-sm-6,
+.col-md-4 {
+  margin-bottom: 1rem; 
+}
+
+.card-title {
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.card-text {
+  font-size: 1.25rem; 
+  text-align: center;
+}
+
+.btn-link {
+  text-decoration: none;
+}
+
+.navy-Color {
+  color: #0020bb !important;
+}
+
+.container-fluid h3 {
+  margin: 0 0 24px;
+  line-height: 1.2;
+  letter-spacing: -1.68px;
+  font-weight: 100;
+  color: #0020bb;
+  padding-top: 60px;
+}
+
+.management-top {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.management-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.management-bottom {
+  background-color: #0ea5e9;
+  width: 100%;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 0 1rem;
+}
+
+.management-bottom-title {
+  color: white;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-weight: normal;
+  margin: 0;
+}
+
+.management-bottom-text {
+  color: white;
+  margin: 0;
+}
+
+.management-bottom-btn {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Customer-section p, .windows-section p {
+  padding-top: 10px;
+  color: rgba(0, 0, 0, 0.76);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.About-promotion h1 {
+  color: #0e7490;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.About-promotion p {
+  color: rgba(0, 0, 0, 0.679);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.vertical-line {
+  border-right: 1px solid skyblue;
+  height: 80px;
+  width: 1px;
+}
+
+.Statement-section h3,
+.windows-section h1 {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.Statement-section span {
+  color: #0e7490;
+}
+
+.statement-img {
+  margin: 40px 0;
+  max-width: 100%;
+  height: auto;
+}
+
+.feature-windows {
+  background-color: rgba(128, 128, 128, 0.123);
+}
+
+.windows-section img {
+  padding: 30px;
+}
+
+.footer-section h3 {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 16px;
+}
+
+.footer-section ul li:last-child {
+  margin-bottom: 0;
+}
+
+.footer-section ul li a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: rgba(128, 128, 128, 0.964);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.border-line {
+  width: 94%;
+  margin: 0 auto;
+  border-bottom: 1px solid #ccc;
+}
+
+.footer-visas img {
+  max-width: 300px;
+  height: auto;
+  display: block;
+}
+
+.footer-social span {
+  font-size: 14px;
+  color: grey;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
