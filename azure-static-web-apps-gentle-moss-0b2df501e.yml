@@ -16,7 +16,7 @@ jobs:
   pool:
     name: Default
     demands:
-      - agent.name -equals TechColleaguesServerAZAgent
+      - agent.name -equals TECHCOLLEAGUESH
   variables:
   - group: Azure-Static-Web-Apps-gentle-moss-0b2df501e-variable-group
   steps:
