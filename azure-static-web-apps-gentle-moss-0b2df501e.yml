@@ -18,7 +18,7 @@ jobs:
     demands:
       - agent.name -equals TechColleaguesAzureLinuxSelfAgent
   variables:
-  - group: Azure-Static-Web-Apps-gentle-moss-0b2df501e-variable-group
+  - group: azure-static-web-apps-gentle-moss-0b2df501e-variable-group
   steps:
   - checkout: self
     submodules: true
