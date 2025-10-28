@@ -18,13 +18,13 @@ jobs:
     demands:
       - agent.name -equals TechColleaguesAzureLinuxSelfAgent
   variables:
-  - group: azure-static-web-apps-gentle-moss-0b2df501e-variable-group
+  - group: sale_mobilizer_variable_group
   steps:
   - checkout: self
     submodules: true
   - task: AzureStaticWebApp@0
     inputs:
-      azure_static_web_apps_api_token: $(AZURE_STATIC_WEB_APPS_API_TOKEN_GENTLE_MOSS_0B2DF501E)
+      azure_static_web_apps_api_token: $(sale_mobilizer_deployment_token)
 ###### Repository/Build Configurations - These values can be configured to match your app requirements. ######
 # For more information regarding Static Web App workflow configurations, please visit: https://aka.ms/swaworkflowconfig
       app_location: "/" # App source code path
