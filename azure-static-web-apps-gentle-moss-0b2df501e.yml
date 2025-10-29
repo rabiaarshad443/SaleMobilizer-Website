@@ -16,7 +16,7 @@ jobs:
   pool:
     name: Default
     demands:
-      - agent.name -equals TechColleaguesAzureLinuxSelfAgent
+      - agent.name -equals TechColleaguesAgent1
   variables:
   - group: sale_mobilizer_variable_group
   steps:
