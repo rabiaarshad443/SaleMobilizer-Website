@@ -28,9 +28,32 @@ body {
   border-radius: 10px;
 }
 
+.plan-card {
+  max-width: 90%;
+}
+
+.tick-img{
+  width: 80px; 
+  height: 48px
+}
+
+.tick-item {
+  display: flex;
+  align-items: start;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  justify-content: center;
+}
+
 .card-body {
   width: 100%;
-  height: 400px;
+  height: 450px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease-in-out;
 }
 
 .border-top-secondary {
@@ -47,6 +70,10 @@ body {
 
 .dollar {
   margin-left: 100px;
+}
+
+.sale-mobilizer-log{
+  max-width: 100%
 }
 
 .feature-compare {
@@ -73,6 +100,14 @@ body {
   margin-bottom: 0;
 }
 
+.footer-section h3 {
+  margin: 0 0 24px;
+  line-height: 1.2;
+  letter-spacing: -1.68px;
+  font-weight: 100;
+  color: black;
+}
+
 .footer-section ul li a {
   display: flex;
   align-items: center;
@@ -90,7 +125,7 @@ body {
 }
 
 .footer-visas img {
-  max-width: 300px;
+  max-width: 250px;
   height: auto;
   display: block;
 }
@@ -110,12 +145,91 @@ body {
   .row > .col-md-4 > .d-flex {
     max-width: 320px;
     margin-left: auto;
+
   }
 }
 
-@media (max-width: 767px) {
-  .row > .col-md-4 > .d-flex {
-    justify-content: space-around !important;
+@media (min-width: 768px) and (max-width: 991.98px)  {
+  .btn-primary,
+  .btn-success {
     width: 100%;
+    max-width: 200px;
+    height: 60px;
+    font-size: 14px !important;
+    text-align: center;
   }
+
+ .card-body {
+    width: 100% !important;
+    max-width: 400px !important;
+    height: auto !important;
+  }
+
+  .dollar {
+    margin-left: 20px;
+  }
+
+  .list-unstyled {
+    text-align: center;
+  }
+
+  .list-unstyled li {
+    justify-content: flex-start !important;
+  }
+
+  .list-unstyled li img {
+    margin-top: 3px;
+  }
+
+  .feature-lite-pro {
+    font-size: 12px !important;
+  }
+
+    #navbarNav {
+    background-color: #f8f9fa; /* Light background for collapsed menu */
+    padding: 10px 20px;
+    border-radius: 0 0 10px 10px;
+  }
+}
+
+.navbar {
+  z-index: 1050;
+}
+
+
+@media (max-width: 392px){
+   .btn-primary,
+  .btn-success {
+    width: 100%;
+    max-width: 200px;
+    height: 40px;
+    font-size: 14px !important;
+    text-align: center;
+  }
+
+  .card-body {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .dollar {
+    margin-left: 20px;
+  }
+
+  .list-unstyled {
+    text-align: center;
+  }
+
+  .list-unstyled li {
+    justify-content: flex-start !important;
+  }
+
+  .list-unstyled li img {
+    margin-top: 3px;
+  }
+
+  .feature-lite-pro {
+    font-size: 10px !important;
+  }
+
 }

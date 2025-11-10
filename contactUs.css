@@ -71,13 +71,9 @@ form .wide-input {
   cursor: pointer !important;
 }
 
-.footer-section h3,
-.footer-section ul li a,
-.footer-social span {
-  composes: lucida-font;
-}
-
 .footer-section h3 {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
   margin-bottom: 10px;
 }
 
@@ -85,6 +81,14 @@ form .wide-input {
   list-style: none;
   padding-left: 0;
   margin: 0;
+}
+
+.footer-section h3 {
+  margin: 0 0 24px;
+  line-height: 1.2;
+  letter-spacing: -1.68px;
+  font-weight: 100;
+  color: black;
 }
 
 .footer-section ul li {
@@ -99,12 +103,16 @@ form .wide-input {
   display: flex;
   align-items: center;
   gap: 8px;
+  text-decoration: none;
   color: rgba(128, 128, 128, 0.964);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
-.footer-social span {
-  font-size: 14px;
-  color: grey;
+.border-line {
+  width: 94%;
+  margin: 0 auto;
+  border-bottom: 1px solid #ccc;
 }
 
 .footer-visas img {
@@ -113,10 +121,11 @@ form .wide-input {
   display: block;
 }
 
-.border-line {
-  width: 94%;
-  margin: 0 auto;
-  border-bottom: 1px solid #ccc;
+.footer-social span {
+  font-size: 14px;
+  color: grey;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 .feature-windows {
