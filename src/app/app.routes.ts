@@ -1,6 +1,4 @@
 import { Routes } from '@angular/router';
-import { HeaderComponent } from './Shared/header/header';
-import { FooterComponent } from './Shared/footer/footer';
 import { HomeComponent } from './Components/home/home';
 import { AboutComponent } from './Components/about/about';
 import { WorkComponent } from './Components/work/work';
@@ -12,12 +10,10 @@ import { ContactComponent } from './Components/contact/contact';
 export const routes: Routes = [
 
 { path: '', component: HomeComponent }, 
-{ path: 'Header', component: HeaderComponent },
-{ path: 'Footer', component: FooterComponent },
-{path: 'About', component: AboutComponent},
-{path: 'Work', component: WorkComponent},
-{path: 'Feature', component: FeatureComponent},
-{path: 'Client', component: ClientComponent},
-{path: 'Contact', component: ContactComponent}
+{path: 'about', component: AboutComponent},
+{path: 'work', component: WorkComponent},
+{path: 'feature', component: FeatureComponent},
+{path: 'client', component: ClientComponent},
+{path: 'contact', component: ContactComponent}
 
 ];

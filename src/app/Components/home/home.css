@@ -5,12 +5,172 @@
 }
 
 body {
-  padding-top: 120px;
+  padding-top: 80px;
 }
 
-.logo-img {
-  width: 80px;
+.about-sale {
+  padding-top: 30px;
+  padding-bottom: 80px;
+  max-width: 900px;
+  margin: 0 auto;
 }
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  font-size: 0.90rem;
+  color: rgb(53, 51, 51);
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+ background: linear-gradient(
+    90deg,
+    #FA0E0E 0%,
+    #f02a2a 60%,
+    #2a2f3a 100%   
+  );
+  color: #fff;
+  border: none;
+  padding: 8px 45px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 999;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.hero-btn:hover {
+  background-color: #c40811;
+}
+
+.hero-footer {
+  margin-top: 9px;
+  font-size: 0.85rem;
+  color: rgb(68, 67, 67);
+}
+
+/* SECTION */
+.why-section {
+  background: #f3efef;
+  width: 100vw; /* full viewport width */
+  margin: 0 !important;
+  padding: 80px 0;
+}
+
+
+.why-left {
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.why-right {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.why-right img.pc-image {
+  max-width: 100%;
+  width: 100%;
+  display: block;
+  margin: 0;
+}
+
+/* TITLE */
+.why-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #000;
+}
+
+/* DESCRIPTION */
+.why-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555;
+  max-width: 480px;
+}
+
+/* LIST */
+.why-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 28px;
+}
+
+.why-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: #000;
+  margin-bottom: 14px;
+}
+
+/* TICK */
+.tick {
+  width: 18px;
+  height: 18px;
+  background: #000;
+  border-radius: 50%;
+  position: relative;
+}
+
+.tick::after {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 10px;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(45deg);
+  top: 2px;
+  left: 6px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 .advantage-section-main {
   background-color: rgba(135, 207, 235, 0.1);

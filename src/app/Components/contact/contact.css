@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding-top: 80px;
+  background-color: #fff;
+}
+
+a {
+  text-decoration: none;
+}
+
+.img-fluid {
+  max-width: 100%;
+}
+
+.navbar-bg {
+  background-color: white !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.logo-img {
+  width: 80px !important;
+}
+
+.nav-link:hover {
+  color: #0ea5e9 !important;
+}
+
+.wide-input,
+.form-control.wide-input {
+  max-width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(128, 128, 128, 0.596) !important;
+}
+
+.wide-input:focus,
+.form-control.wide-input:focus {
+  border: 3px solid #007bff !important;
+  outline: none;
+  box-shadow: none !important;
+}
+
+form .wide-input {
+  width: 100%;
+  max-width: 100%;
+}
+
+.msg-btn {
+  background-color: #0ea5e9;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  width: 100% !important;
+  max-width: 400px !important;
+  display: flex !important;
+  justify-content: center !important;
+  margin: 20px auto 0 !important;
+  border-radius: 30px !important;
+  font-size: 20px !important;
+}
+
+.msg-btn:hover {
+  background-color: #3399ff !important;
+  cursor: pointer !important;
+}
+
+.footer-section h3 {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.footer-section h3 {
+  margin: 0 0 24px;
+  line-height: 1.2;
+  letter-spacing: -1.68px;
+  font-weight: 100;
+  color: black;
+}
+
+.footer-section ul li {
+  margin-bottom: 16px;
+}
+
+.footer-section ul li:last-child {
+  margin-bottom: 0;
+}
+
+.footer-section ul li a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: rgba(128, 128, 128, 0.964);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.border-line {
+  width: 94%;
+  margin: 0 auto;
+  border-bottom: 1px solid #ccc;
+}
+
+.footer-visas img {
+  max-width: 300px;
+  height: auto;
+  display: block;
+}
+
+.footer-social span {
+  font-size: 14px;
+  color: grey;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.feature-windows {
+  background-color: rgba(128, 128, 128, 0.123);
+}
+
+@media (max-width: 991.98px) {
+  .text-center.mb-5 {
+    text-align: center;
+  }
+
+  .col-12.col-lg-5,
+  .col-12.col-lg-7 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .col-12.col-lg-7 form {
+    width: 100%;
+    max-width: 500px;
+  }
+}

@@ -3,12 +3,12 @@ import { RouterOutlet } from '@angular/router';
 import { HeaderComponent } from './Shared/header/header';
 import { FooterComponent } from './Shared/footer/footer';
 
-
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,HeaderComponent, FooterComponent],
+  standalone: true,
+  imports: [RouterOutlet, HeaderComponent, FooterComponent],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrls: ['./app.css'],
 })
 export class App {
   protected readonly title = signal('salemobilizerwebsite');
