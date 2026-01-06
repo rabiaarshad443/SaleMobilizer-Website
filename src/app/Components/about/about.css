@@ -11,23 +11,6 @@ body {
   background-color: #fff;
 }
 
-a {
-  text-decoration: none;
-}
-
-.navbar-bg {
-  background-color: white !important;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
-}
-
-.logo-img {
-  width: 80px !important;
-}
-
-.nav-link:hover {
-  color: #0ea5e9 !important;
-}
-
 .about-us,
 .mission-section,
 .vision-section,
@@ -39,7 +22,7 @@ a {
   padding: 40px 30px;
   background: #fff;
   border-radius: 12px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  /* box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1); */
 }
 
 .offer-section,
@@ -48,7 +31,7 @@ a {
   padding: 40px 30px;
   background: #fff;
   border-radius: 12px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  /* box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1); */
 }
 
 .about-us {
@@ -56,7 +39,7 @@ a {
   padding: 60px 40px;
   background: #fff;
   border-radius: 12px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  /* box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1); */
 }
 
 .about-us .section-heading {
@@ -451,51 +434,3 @@ a {
   text-align: justify;
 }
 
-.footer-section h3 {
-  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
-    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-  margin-bottom: 10px;
-}
-
-.footer-section ul {
-  list-style: none;
-  padding-left: 0;
-  margin: 0;
-}
-
-.footer-section ul li {
-  margin-bottom: 16px;
-}
-
-.footer-section ul li:last-child {
-  margin-bottom: 0;
-}
-
-.footer-section ul li a {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  text-decoration: none;
-  color: rgba(128, 128, 128, 0.964);
-  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
-    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
-
-.border-line {
-  width: 94%;
-  margin: 0 auto;
-  border-bottom: 1px solid #ccc;
-}
-
-.footer-visas img {
-  max-width: 300px;
-  height: auto;
-  display: block;
-}
-
-.footer-social span {
-  font-size: 14px;
-  color: grey;
-  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
-    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
