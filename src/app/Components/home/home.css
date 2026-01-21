@@ -8,7 +8,7 @@ body {
   padding-top: 80px;
 }
 
-/* HERO / ABOUT (CENTERED) */
+/* HERO */
 .about-sale {
   max-width: 900px;
   margin: 0 auto;
@@ -103,80 +103,6 @@ body {
     padding: 30px 20px;
   }
 }
-
-/* .use-product-section {
-  background-color: #fff;
-  padding-top: 50px;
-  padding-bottom: 50px;
-  padding-left: 50px; 
-  padding-right: 30px;
-}
-
-.use-product-section .section-subtitle {
-  color: #FA0E0E;
-  font-weight: 500;
-  margin-bottom: 10px;
-  font-size: 1.5rem;
-}
-
-.use-product-section .section-title {
-  font-size: 2rem;
-  font-weight: 700;
-  margin-bottom: 20px;
-}
-
-.use-product-section .section-desc {
-  font-size: 1rem;
-  color: #000;
-  line-height: 1.6;
-  margin-bottom: 20px;
-}
-
-.use-product-section .feature-list {
-  list-style: none;
-  padding: 0;
-}
-
-.use-product-section .feature-list li {
-  position: relative;
-  padding-left: 25px;
-  margin-bottom: 12px;
-}
-
-.use-product-section .feature-list li::before {
-  content: "✔";
-  position: absolute;
-  left: 0;
-  color: #FA0E0E;
-  font-size: 16px;
-  top: 0;
-}
-
-.video-wrapper {
-  position: relative;
-  padding-bottom: 56.25%; 
-  height: 0;
-  overflow: hidden;
-}
-
-.video-wrapper iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 70%;
-  height: 100%;
-}
-
-@media (max-width: 768px) {
-  .use-product-section .col-lg-6 {
-    margin-bottom: 20px;
-    text-align: center;
-  }
-
-  .feature-list li {
-    padding-left: 20px;
-  }
-} */
 
 .product-section {
   background-color: #fff;
