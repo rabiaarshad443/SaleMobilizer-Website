@@ -7,8 +7,16 @@
 
   <p class="hero-subtitle">Easy to use, modern and reliable Windows POS system.</p>
 
-  <button class="hero-btn">Download</button>
+<div class="hero-buttons">
+  <button class="hero-btn" onclick="window.location.href='https://salemobilizerstoragedev.z10.web.core.windows.net/'">
+    Download
+  </button>
   <p class="mt-2">For Windows 7/8+/10/11</p>
+
+  <!-- <button class="hero-btn" onclick="window.location.href='https://calendly.com/tahir-aslam-techcolleagues/meeting-with-tahir-aslam-founder-tech-colleagues'">
+    Book a Meeting
+  </button> -->
+</div>
 </section>
 
 <!-- WHY SECTION -->
@@ -44,7 +52,6 @@
 <!-- PRODUCT SECTION -->
 <section class="product-section">
   <div class="container">
-    <!-- LEFT SIDE - TEXT -->
     <div class="left-content">
       <p class="subtitle">Powerful & Flexible POS</p>
       <h2 class="title">Manage Your Sales Efficiently</h2>
@@ -55,7 +62,6 @@
       </p>
     </div>
 
-    <!-- RIGHT SIDE - VIDEO -->
     <div class="right-content">
       <div class="video-wrapper">
         <div class="video-container">
@@ -181,3 +187,55 @@
 </div>
 
 <!-- Analytics Dashboard -->
+<section class="analytics">
+  <h1>Analytics dashboard</h1>
+  <p class="desc">
+    Track sales and item statistics in real-time. Analyze your sales,
+    best selling items, customers and discounts easily and in one place.
+    Use advantages of built-in daily reports to spend your time as efficiently as possible.
+  </p>
+  <div class="dashboard-image">
+    <img src="images/ana.png" alt="Analytics Dashboard" />
+  </div>
+</section>
+
+<!-- Success section -->
+ <section class="testimonials">
+  <p class="small-title">Testimonials</p>
+  <h2>Our success stories</h2>
+
+  <p class="subtitle short">
+    Discover how our platform helps sales teams work smarter and achieve
+    better results.
+  </p>
+
+  <div class="slider-container">
+    <button class="nav prev" (click)="prevTestimonial()">&#10094;</button>
+    <div class="cards-wrapper">
+      <div class="card" *ngIf="testimonials[testimonialIndex]">
+        <p>{{ testimonials[testimonialIndex].text }}</p>
+        <div class="user">
+          <img [src]="testimonials[testimonialIndex].img" />
+          <span>
+            <strong>{{ testimonials[testimonialIndex].name }}</strong>
+            • {{ testimonials[testimonialIndex].company }}
+          </span>
+        </div>
+      </div>
+
+      <div class="card" *ngIf="testimonials[testimonialIndex + 1]">
+        <p>{{ testimonials[testimonialIndex + 1].text }}</p>
+        <div class="user">
+          <img [src]="testimonials[testimonialIndex + 1].img" />
+          <span>
+            <strong>{{ testimonials[testimonialIndex + 1].name }}</strong>
+            • {{ testimonials[testimonialIndex + 1].company }}
+          </span>
+        </div>
+      </div>
+
+    </div>
+    <button class="nav next" (click)="nextTestimonial()">&#10095;</button>
+  </div>
+</section>
+
