@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
-
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-home',
-  imports: [],
+  imports: [CommonModule],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
@@ -72,6 +72,41 @@ export class HomeComponent {
     const gallery = document.querySelector('.screenshots-gallery') as HTMLElement;
     if (gallery) {
       gallery.scrollBy({ left: 300, behavior: 'smooth' });
+    }
+  }
+
+  testimonialIndex: number = 0;
+
+  testimonials = [
+    {
+      text: 'Thanks to the sales mobilizer, our route sellers feel more comfortable when working and achieving their sales goals.',
+      name: 'Max Duran',
+      company: 'Easynet',
+      img: 'images/maxduran.png'
+    },
+    {
+      text: 'The platform helped our team optimize workflow and increase productivity.',
+      name: 'Sarah Johnson',
+      company: 'Tech Solutions',
+      img: 'images/sara.png'
+    },
+    {
+      text: 'Sales tracking and reporting became extremely easy and reliable.',
+      name: 'John Carter',
+      company: 'Retail Hub',
+      img: 'images/john.png'
+    }
+  ];
+
+  nextTestimonial(): void {
+    if (this.testimonialIndex < this.testimonials.length - 2) {
+      this.testimonialIndex++;
+    }
+  }
+
+  prevTestimonial(): void {
+    if (this.testimonialIndex > 0) {
+      this.testimonialIndex--;
     }
   }
 }
