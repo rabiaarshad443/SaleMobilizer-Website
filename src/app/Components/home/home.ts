@@ -109,4 +109,15 @@ export class HomeComponent {
       this.testimonialIndex--;
     }
   }
+
+   officeAddress = 'Cloud Emporium, Executive block, Gulberg Greens, 45000, Islamabad, Pakistan';
+  officeImage = 'images/officebuilding.png';
+
+  bookMeeting(): void {
+    window.open(
+      'https://calendly.com/tahir-aslam-techcolleagues/meeting-with-tahir-aslam-founder-tech-colleagues',
+      '_blank'
+    );
+  }
+
 }
