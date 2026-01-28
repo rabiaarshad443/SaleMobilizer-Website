@@ -9,7 +9,6 @@ body {
 }
 
 /* HERO */
-/* HERO */
 .about-sale {
   max-width: 900px;
   margin: 0 auto;
@@ -33,27 +32,40 @@ body {
 
 .hero-buttons {
   display: flex;
-  flex-direction: column; 
-  align-items: center;    
-  gap: 15px;              
-  margin-top: 20px;       
+  flex-direction: row;       
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  justify-content: center;   
 }
 
-.hero-btn {
-  background: linear-gradient(90deg, #FA0E0E, #f02a2a, #2a2f3a);
+.hero-btn1 {
   background: linear-gradient(90deg, #FA0E0E, #f02a2a, #2a2f3a);
   color: #fff;
   border: none;
   padding: 8px 45px;
-  border-radius: 30px;
+  border-radius: 30px;       
   font-weight: 700;
+  font-size: 15px;
   cursor: pointer;
   transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.hero-btn:hover {
+.hero-btn1:hover {
   transform: translateY(-2px);
   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.hero-btn2 {
+  background: transparent;
+  color: #e53935;
+  border: 2px solid #e53935;
+  padding: 8px 45px;        
+  border-radius: 30px;      
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
 .why-section {
@@ -129,7 +141,6 @@ body {
   padding: 60px 40px;
 }
 
-
 .container {
   max-width: 1200px;
   margin: 0 auto;
@@ -160,7 +171,6 @@ body {
   font-weight: bold;
   margin-bottom: 12px;
 }
-
 
 .title {
   font-size: 38px;
@@ -322,11 +332,6 @@ body {
   .right-content {
     justify-content: center;
   }
-
-  
-
-  
-
   
   .left-content {
     padding-right: 0;
@@ -360,7 +365,6 @@ body {
   }
 }
 
-
 /* SALES SECTION */
 .container1 {
   margin: 0 auto;
@@ -377,10 +381,9 @@ body {
 
 .hero .brand {
   color: #ff4444;
-  font-size: 14px;
+  font-size: 18px;
   font-weight: bold;
   margin-bottom: 14px;
-  text-transform: uppercase;
   letter-spacing: 1px;
 }
 
@@ -886,7 +889,10 @@ body {
     110deg,
     #ff0000 10%,
     #b00000 80%,
+    #ff0000 10%,
+    #b00000 80%,
     #000000 145%,
+    #000000 380%
     #000000 380%
   );
   color: #fff;
@@ -999,7 +1005,7 @@ body {
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
-  border-radius: 8px;
+  border-radius: 30px;
   box-shadow: 0 4px 15px rgba(229, 57, 53, 0.3);
   transition: all 0.3s ease;
   position: relative;
