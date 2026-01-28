@@ -326,6 +326,8 @@ body {
   
 
   
+
+  
   .left-content {
     padding-right: 0;
     text-align: left;
@@ -882,10 +884,10 @@ body {
 .cta-btn {
   background: linear-gradient(
     110deg,
-    #ff0000 0%,
-    #b00000 45%,
+    #ff0000 10%,
+    #b00000 80%,
     #000000 145%,
-    #000000 130%
+    #000000 380%
   );
   color: #fff;
   border: none;
@@ -927,3 +929,164 @@ body {
   height: auto;
 }
 
+/* Connect us section */
+.connect-section {
+  padding: 60px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.connect-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.connect-left {
+  flex: 1 1 350px;
+  animation: slideInLeft 0.8s ease-out;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.connect-left h2 {
+  color: #000;
+  margin-bottom: 16px;
+  font-size: 36px;
+  font-weight: 700;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.2;
+  position: relative;
+  display: inline-block;
+}
+
+.connect-left h2::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  border-radius: 2px;
+}
+
+.connect-left p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  max-width: 500px;
+}
+
+.connect-btn {
+  background: linear-gradient(135deg, #e53935 0%, #c62828 100%);
+  color: #ffffff;
+  border: none;
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(229, 57, 53, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.connect-btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.connect-btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.connect-btn:hover {
+  background: linear-gradient(135deg, #c62828 0%, #b71c1c 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(229, 57, 53, 0.4);
+}
+
+.connect-btn:active {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(229, 57, 53, 0.3);
+}
+
+.connect-right {
+  flex: 1 1 350px;
+  text-align: right;
+  animation: slideInRight 0.8s ease-out;
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.office-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  transition: all 0.4s ease;
+  border: 3px solid #ffffff;
+}
+
+.office-img:hover {
+  transform: scale(1.05) rotate(1deg);
+  box-shadow: 0 12px 40px rgba(229, 57, 53, 0.2);
+}
+
+@media (max-width: 768px) {
+  .connect-section {
+    padding: 40px 15px;
+  }
+  
+  .connect-container {
+    gap: 30px;
+  }
+  
+  .connect-left h2 {
+    font-size: 28px;
+  }
+  
+  .connect-right {
+    text-align: center;
+  }
+  
+  .connect-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
