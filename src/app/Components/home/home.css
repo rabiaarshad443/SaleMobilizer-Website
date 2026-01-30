@@ -887,13 +887,9 @@ body {
 .cta-btn {
   background: linear-gradient(
     110deg,
-    #ff0000 10%,
-    #b00000 80%,
-    #ff0000 10%,
-    #b00000 80%,
-    #000000 145%,
-    #000000 380%
-    #000000 380%
+    #ff0000 0%,
+    #b00000 50%,
+    #800000 100%
   );
   color: #fff;
   border: none;
@@ -905,9 +901,8 @@ body {
   transition: all 0.3s ease;
 }
 
-
 .cta-btn:hover {
-  background: #cc0000;
+  background: #cc0000; 
 }
 
 /* Windows Section */
