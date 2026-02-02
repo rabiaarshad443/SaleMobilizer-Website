@@ -1,1 +1,158 @@
-<p>work works!</p>
+<!-- Hero -->
+<section class="sale-mobilizer">
+  <div class="hero-section">
+    <img src="images/work.jpg" class="hero-bg">
+    <div class="hero-text">
+      <h1>Sale Mobilizer</h1>
+      <p class="subtitle">How It Works – Simplified & Smart</p>
+    </div>
+  </div>
+</section>
+
+<!-- Steps Section -->
+<section class="steps-section">
+  <h1 class="steps-title">How It Works</h1>
+  <div class="steps-container">
+    <div class="step-card" *ngFor="let step of steps" (click)="openModal(step.image)">
+      <img [src]="step.image" class="step-image" alt="{{ step.title }}">
+      <h2>{{ step.title }}</h2>
+      <p>{{ step.description }}</p>
+    </div>
+  </div>
+</section>
+<!-- Modal -->
+<div class="modal" [class.show]="modalVisible">
+  <span class="close" (click)="closeModal()">&times;</span>
+  <img class="modal-image" [src]="selectedImage" alt="Large Image">
+</div>
+
+
+<!-- Users -->
+<section class="sm-users">
+  <div class="container">
+    <h2 class="section-title white">Who Can Use Sale Mobilizer?</h2>
+    <div class="user-cards">
+      <div class="card">
+        <h3>Retail Businesses</h3>
+        <p>Track daily sales and improve store performance.</p>
+      </div>
+      <div class="card">
+        <h3>Sales Managers</h3>
+        <p>Monitor team activities and analyze performance.</p>
+      </div>
+      <div class="card">
+        <h3>Sales Representatives</h3>
+        <p>Manage leads and update sales on the go.</p>
+      </div>
+      <div class="card">
+        <h3>Startups</h3>
+        <p>Scale sales operations with real-time insights.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Benefits -->
+<section class="sm-benefits">
+  <div class="container benefits-wrapper">
+    <div class="benefits-content">
+      <h2>How Sale Mobilizer Helps Your Business</h2>
+      <p>
+        Sale Mobilizer empowers your business with real-time insights,
+        smarter sales tracking, and better decision-making helping
+        you grow faster and stay ahead of the competition.
+      </p>
+    </div>
+    <div class="benefits-list">
+      <div class="benefit-item">
+        <span>01</span>
+        <div>
+          <h4>Increase Sales Productivity</h4>
+          <p>Track performance and focus on high-impact sales activities.</p>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <span>02</span>
+        <div>
+          <h4>Reduce Manual Work</h4>
+          <p>Automated reports save time and minimize errors.</p>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <span>03</span>
+        <div>
+          <h4>Real-Time Business Insights</h4>
+          <p>Make confident decisions with up-to-date sales data.</p>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <span>04</span>
+        <div>
+          <h4>Improve Team Accountability</h4>
+          <p>Monitor activities and ensure consistent performance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Security Section -->
+<section class="sm-security">
+  <div class="container">
+    <div class="security-header">
+      <span class="top-line"></span>
+      <h2>Secure, Reliable & Scalable</h2>
+      <p>
+        Sale Mobilizer is designed with enterprise-level security and a reliable
+        architecture to support your business at every stage of growth.
+      </p>
+    </div>
+    <div class="security-features">
+      <div class="feature">
+        <h3>Secure Data Protection</h3>
+        <p>
+          Your sales data is safely stored with controlled access and
+          modern security practices.
+        </p>
+      </div>
+      <div class="feature">
+        <h3>Reliable Performance</h3>
+        <p>
+          Enjoy consistent system performance with dependable uptime
+          for daily operations.
+        </p>
+      </div>
+      <div class="feature">
+        <h3>Scalable Infrastructure</h3>
+        <p>
+          Easily expand your sales operations without worrying about
+          performance or limits.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="sm-faq">
+  <div class="container">
+    <h2 class="faq-title">Frequently Asked Questions</h2>
+    
+    <div class="faq-item" *ngFor="let faq of faqs; let i = index" (click)="toggle(i)">
+      <div class="faq-question" [class.active]="activeIndex === i">
+        {{ faq.question }}
+        <span class="arrow" [class.open]="activeIndex === i">&#9656;</span>
+      </div>
+      <div class="faq-answer" [class.show]="activeIndex === i">
+        {{ faq.answer }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Cta Section -->
+  <div class="cta-section">
+  <p>Ready to start?</p>
+  <a href="/" class="cta-button">Get Started</a>
+</div>
