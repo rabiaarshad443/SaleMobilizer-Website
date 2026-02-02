@@ -1,88 +1,92 @@
-<div class="container">
-      <div class="text-center mb-5">
-        <h1>Contact us</h1>
-        <h4 class="fw-light">How can we help you today?</h4>
+<div class="about-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7 mb-4">
+        <h1 class="display-4 fw-bold navy-color mb-3">Sale Mobilizer</h1>
+        <p class="lh-lg text-black">
+         At Sale Mobilizer, we harness the power of AI to deliver exceptional digital experiences. 
+      Our team of innovators and engineers crafts intelligent solutions that drive growth, enhance user engagement, 
+      and push the boundaries of technology. We are committed to shaping the future by combining creativity, data-driven insights, 
+      and advanced AI to transform ideas into impactful, real-world solutions.
+        </p>
       </div>
-      <div class="row gy-5 gx-lg-5">
-        <div class="col-12 col-lg-5">
-          <h3>Office</h3>
-          <p>
-            Tech Colleagues <br />
-            Gulberg green, <br />
-            Islamabad
-          </p>
-          <h4>Sales</h4>
-          <a href="mailto:hr@techcolleagues.com" class="text-decoration-none"
-            >hr@techcolleagues.com</a
-          >
-          <h4 class="mt-2">Support</h4>
-          <p>
-            <a href="#" class="text-decoration-none">Visit Help Center</a>
-          </p>
 
-          <h4 class="mt-2">Contact Us:</h4>
-          <ul class="list-unstyled">
-            <li>
-              Email:
-              <a
-                href="mailto:support@techcolleagues.com"
-                class="text-decoration-none"
-                >support@techcolleagues.com</a
+      <div class="col-lg-5">
+        <div class="contact-card bg-white shadow rounded-4 p-4">
+          <form (submit)="onSubmit1($event)" novalidate>
+            <div class="row mb-3">
+              <div
+                *ngFor="let field of formFields.slice(0, 2)"
+                class="col-12 col-md-6 mb-3 mb-md-0"
               >
-            </li>
-            <li>
-              ContactNo#
-              <a
-                href="https://wa.me/923000910043"
-                target="_blank"
-                class="text-decoration-none"
-              >
-                +92 300 0910043</a
-              >
-            </li>
-          </ul>
-        </div>
-        <div class="col-12 col-lg-7">
-          <form>
-            <div class="mb-3">
+                <label [for]="field.id" class="form-label fw-bold navy-color">{{
+                  field.label
+                }}</label>
+                <input
+                  [id]="field.id"
+                  [type]="field.type"
+                  class="form-control border-0 border-bottom rounded-0 shadow-none"
+                  [placeholder]="field.placeholder"
+                  required
+                />
+                <div class="error text-danger small"></div>
+              </div>
+            </div>
+
+            <div *ngFor="let field of formFields.slice(2)" class="mb-3">
+              <label [for]="field.id" class="form-label fw-bold navy-color">{{
+                field.label
+              }}</label>
               <input
-                type="text"
-                class="form-control wide-input"
-                placeholder="Full name*"
+                [id]="field.id"
+                [type]="field.type"
+                class="form-control border-0 border-bottom rounded-0 shadow-none"
+                [placeholder]="field.placeholder"
                 required
               />
+              <div class="error text-danger small"></div>
             </div>
+
             <div class="mb-3">
-              <input
-                type="email"
-                class="form-control wide-input"
-                placeholder="Email*"
+              <label for="userInterest" class="form-label fw-bold navy-color"
+                >Interested In*</label
+              >
+              <select
+                id="userInterest"
+                class="form-select border-0 border-bottom rounded-0 shadow-none"
                 required
-              />
-            </div>
-            <div class="mb-3">
-              <select class="form-select wide-input" required>
-                <option value="" disabled selected hidden>
-                  General Questions
+              >
+                <option
+                  *ngFor="let option of interestOptions"
+                  [value]="option.value"
+                  [disabled]="option.disabled"
+                  [selected]="option.disabled"
+                >
+                  {{ option.text }}
                 </option>
-                <option value="product-a">Becoming a User</option>
-                <option value="product-b">Suggestion / Feature request</option>
-                <option value="service-x">Product Support</option>
-                <option value="service-y">Something Else</option>
               </select>
+              <div class="error text-danger small"></div>
             </div>
-            <div class="mb-3">
-              <textarea
-                rows="6"
-                class="form-control wide-input"
-                placeholder="Enter your message here..."
-                required
-              ></textarea>
+
+            <div class="mt-4">
+              <p class="small navy-color">
+                You can unsubscribe at any time from communications we may send
+                you. See our
+                <span class="text-decoration-underline">Terms & Privacy</span>
+                notice for more info.
+              </p>
+
+              <button class="btn-contact">
+                <a
+                  href="https://calendly.com/tahir-aslam-techcolleagues/meeting-with-tahir-aslam-founder-tech-colleagues"
+                >
+                  Book My Free Discovery Call
+                </a>
+              </button>
             </div>
-            <button type="submit" class="btn msg-btn btn-primary">
-              Send Message
-            </button>
           </form>
         </div>
       </div>
     </div>
+  </div>
+</div>
