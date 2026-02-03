@@ -13,15 +13,6 @@
     font-size: 3rem;
     font-weight: bold; 
     margin-bottom: 10px;
-.mini-banner {
-    background: transparent; 
-    color: red; 
-    text-align: center;
-    padding: 30px 20px;
-    border-radius: 10px;
-    margin-bottom: 10px;
-    box-shadow: none; 
-    margin-top: 2%;
 }
 
 .mini-banner h4 {
@@ -60,7 +51,6 @@
     background: #ffffff;
     margin-top: -37px;
     padding: 100px 0;
-\
 }
 
 .mini-banner .banner-btn {
@@ -775,6 +765,7 @@
 .commitment-section .image-box:hover img {
     transform: scale(1.05);
 
+
 }
 
 .commitment-section .image-box:hover {
@@ -818,206 +809,55 @@
         order: unset;
     }
 }
-
+}
 
 /* -- CTA Section -- */
 .cta-section {
-    background: linear-gradient(135deg, #e30613 0%, #a50000 100%);
-    color: white;
-    .commitment-section .content-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .commitment-section .image-content,
-    .commitment-section .text-content {
-        order: unset;
-    }
-}
-
-
-/* -- CTA Section -- */
-.cta-section {
-    background: linear-gradient(135deg, #e30613 0%, #a50000 100%);
-    color: white;
-    text-align: center;
-    padding: 80px 20px; 
-    position: relative;
-    overflow: hidden;
-    font-family: 'Poppins', sans-serif;
-    margin-bottom: 5%;
-    margin-top: 5%;
-}
-
-.cta-section::before {
-    content: '';
-    position: absolute;
-    top: -50%;
-    left: -50%;
-    width: 200%;
-    height: 200%;
-    background: radial-gradient(circle, rgba(255,255,255,0.05) 2px, transparent 2px);
-    background-size: 40px 40px;
-    animation: moveBackground 15s linear infinite;
+  background-color: red; 
+  color: #ffffff; 
+  padding: 60px 20px;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  margin-top: 4%;
+  margin-bottom: 4%;
 }
 
 .cta-section .container {
-    position: relative;
-    z-index: 1;
-    max-width: 850px;
-    margin: 0 auto;
+  max-width: 800px;
+  margin: 0 auto;
 }
 
 .cta-section h3 {
-    font-size: 1.5rem; 
-    font-weight: bold;   
-    letter-spacing: -0.5px;
-    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
-    padding: 80px 20px; 
-    position: relative;
-    overflow: hidden;
-    font-family: 'Poppins', sans-serif;
-    margin-bottom: 5%;
-    margin-top: 5%;
-}
-
-.cta-section::before {
-    content: '';
-    position: absolute;
-    top: -50%;
-    left: -50%;
-    width: 200%;
-    height: 200%;
-    background: radial-gradient(circle, rgba(255,255,255,0.05) 2px, transparent 2px);
-    background-size: 40px 40px;
-    animation: moveBackground 15s linear infinite;
-}
-
-.cta-section .container {
-    position: relative;
-    z-index: 1;
-    max-width: 850px;
-    margin: 0 auto;
-}
-
-.cta-section h3 {
-    font-size: 1.5rem; 
-    font-weight: bold;   
-    letter-spacing: -0.5px;
-    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
-    margin-bottom: 20px;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
 }
 
 .cta-section p {
-    font-size: 1rem;  
-    line-height: 1.7;
-    margin-bottom: 30px;
-    opacity: 0.95;
-    color: #fdfdfd;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.cta-section .highlight {
+  font-weight: bold;
+  color: #ffffff;
 }
 
 .cta-section .cta-button {
-    background: white;
-    color: red; 
-    border: none;
-    padding: 18px 35px; 
-    font-size: 0.90em;   
-    font-weight: bold;
-    border-radius: 50px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
-    text-transform: uppercase;
-    letter-spacing: 1px;
+  background-color: #ffffff; 
+  color: #ff0000; 
+  border: 2px solid #ffffff;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 40px;
+  transition: all 0.3s ease;
 }
 
 .cta-section .cta-button:hover {
-    transform: translateY(-3px) scale(1.05);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-}
-
-.highlight {
-    font-weight: 800;
-}
-
-
-@media (max-width: 968px) {
-    .container { padding: 0 25px; }
-    section { padding: 70px 0; }
-    .content-grid { grid-template-columns: 1fr; gap: 50px; }
-    .content-grid.reverse .image-content { order: -1; }
-    .content-grid.reverse .text-content { order: 0; }
-    .features-grid { grid-template-columns: 1fr; gap: 25px; }
-}
-
-@media (max-width: 576px) {
-    .container { padding: 0 20px; }
-    section { padding: 50px 0; }
-    .feature-list li { font-size: 1.05rem; padding: 12px 15px; }
-    .feature-list li i { font-size: 1.2rem; }
-    .feature-card { padding: 35px 25px; }
-    .feature-card i { font-size: 3rem; }
-    .feature-card h4 { font-size: 1.3rem; }
-    .cta-section { padding: 60px 20px; }
-    .cta-section h3 { font-size: 1.8rem; }
-    .cta-section p { font-size: 1.05rem; line-height: 1.8; }
-    .cta-button { padding: 16px 40px; font-size: 1.1rem; }
-    .text-content p { font-size: 1.05rem; line-height: 1.8; text-align: left; }
-}
-}
-
-.cta-section p {
-    font-size: 1rem;  
-    line-height: 1.7;
-    margin-bottom: 30px;
-    opacity: 0.95;
-    color: #fdfdfd;
-}
-
-.cta-section .cta-button {
-    background: white;
-    color: red; 
-    border: none;
-    padding: 18px 35px; 
-    font-size: 0.90em;   
-    font-weight: bold;
-    border-radius: 50px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-.cta-section .cta-button:hover {
-    transform: translateY(-3px) scale(1.05);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-}
-
-.highlight {
-    font-weight: 800;
-}
-
-
-@media (max-width: 968px) {
-    .container { padding: 0 25px; }
-    section { padding: 70px 0; }
-    .content-grid { grid-template-columns: 1fr; gap: 50px; }
-    .content-grid.reverse .image-content { order: -1; }
-    .content-grid.reverse .text-content { order: 0; }
-    .features-grid { grid-template-columns: 1fr; gap: 25px; }
-}
-
-@media (max-width: 576px) {
-    .container { padding: 0 20px; }
-    section { padding: 50px 0; }
-    .feature-list li { font-size: 1.05rem; padding: 12px 15px; }
-    .feature-list li i { font-size: 1.2rem; }
-    .feature-card { padding: 35px 25px; }
-    .feature-card i { font-size: 3rem; }
-    .feature-card h4 { font-size: 1.3rem; }
-    .cta-section { padding: 60px 20px; }
-    .cta-section h3 { font-size: 1.8rem; }
-    .cta-section p { font-size: 1.05rem; line-height: 1.8; }
-    .cta-button { padding: 16px 40px; font-size: 1.1rem; }
-    .text-content p { font-size: 1.05rem; line-height: 1.8; text-align: left; }
+  background-color: #ff0000; 
+  color: #ffffff; 
+  border: 2px solid #ffffff;
 }
