@@ -75,14 +75,14 @@
 .about-section {
     background: #ffffff;
     margin-top: -37px;
-    padding: 100px 0;
+    padding: 50px 0;
 }
 
 .about-section .section-title {
     font-size: 1.5rem;
     margin-bottom: 19px;
     color: red;
-    font-weight: 800;
+    font-weight: bold;
     letter-spacing: -0.3px;
     line-height: 1.2;
 }
@@ -133,7 +133,6 @@
 .about-section .text-content {
     padding: 20px 0;
 }
-
 
 .about-section .content-grid {
     display: grid;
@@ -522,7 +521,7 @@
 }
 
 .choose-section .section-title {
-    font-size: 1.5rem;
+    font-size: 2rem;
     margin-bottom: 40px;
     color: red;
     font-weight: 800;
@@ -692,9 +691,6 @@
         grid-template-columns: repeat(2, 1fr);
     }
 }
-    .choose-section .features-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
 }
 
 @media (max-width: 480px) {
@@ -702,11 +698,7 @@
         grid-template-columns: 1fr;
     }
 }
-@media (max-width: 480px) {
-    .choose-section .features-grid {
-        grid-template-columns: 1fr;
-    }
-}
+
 
 /*-- Commitment Section --*/
 .commitment-section {

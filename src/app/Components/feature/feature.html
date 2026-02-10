@@ -1,982 +1,153 @@
-<div class="container py-2">
-      <div class="row justify-content-center text-center mb-3">
-        <div class="col-lg-10">
-          <h3 class="text-center display-6 display-md-3 fw-bold mb-2">
-            Features & pricing
-          </h3>
-          <h3 class="fs-6 text-muted">
-            Tech Colleagues offers a fully functional free version you can use
-            indefinitely, along with paid options at affordable prices to
-            support your business grow.
-          </h3>
-        </div>
-      </div>
-      <div class="container">
-        <div class="row justify-content-between g-4">
-          <div class="col-lg-6 col-md-6 px-4 d-flex justify-content-center">
-            <div
-              class="card h-100 border border-2 border-top border-top-5 border-top-secondary w-100"
-            >
-              <div class="card-body text-center">
-                <h3 class="card-title display-6 fw-bold mb-2">Lite</h3>
-                <p class="card-text fs-5 text-muted mb-2">
-                  Best for small family shops where a single cash register is
-                  all you need.
-                </p>
-                <h4 class="display-3 mb-4 dollar dollar">
-                  5000$ <span class="fs-5 text-muted">/month</span>
-                </h4>
 
-                <ul class="list-unstyled mb-2">
-                  <li
-                    class="d-flex align-items-start gap-0 mb-2 justify-content-center justify-content-lg-start"
-                  >
-                    <img width="20" src="./img/greentick.png" alt="Included" />
-                    Use on multiple computers.
-                  </li>
-                  <li
-                    class="d-flex align-items-start gap-2 mb-2 justify-content-center justify-content-lg-start"
-                  >
-                    <img width="20" src="./img/greentick.png" alt="Included" />
-                    Priority support
-                  </li>
-                  <li
-                    class="d-flex align-items-start gap-0 mb-2 justify-content-center justify-content-lg-start"
-                  >
-                    <img width="20" src="./img/greentick.png" alt="Included" />
-                    Monthly or annual subscription model.
-                  </li>
-                </ul>
-                <div class="mt-4">
-                  <a
-                    href="./features.html"
-                    class="btn btn-success btn-lg rounded-pill d-inline-flex align-items-center gap-2"
-                  >
-                    <img
-                      width="30"
-                      src="./img/whitedownload.png"
-                      alt="Download"
-                    />
-                    Download free trial
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-6 col-md-6 px-4 d-flex justify-content-center">
-            <div
-              class="card h-100 border border-2 border-top border-top-5 border-top-primary w-100"
-            >
-              <div class="card-body text-center">
-                <h3 class="card-title display-6 fw-bold mb-2">Pro</h3>
-                <p class="card-text fs-5 text-muted mb-2">
-                  Best for growing businesses or restaurants with multiple cash
-                  registers.
-                </p>
-                <h4 class="display-3 mb-4 dollar">
-                  10000$ <span class="fs-5 text-muted">/month</span>
-                </h4>
-                <ul class="list-unstyled mb-2">
-                  <li
-                    class="d-flex align-items-start gap-0 mb-2 justify-content-center justify-content-lg-start"
-                  >
-                    <img width="20" src="./img/bluetick.png" alt="Included" />
-                    Use on multiple computers
-                  </li>
-                  <li
-                    class="d-flex align-items-start gap-2 mb-2 justify-content-center justify-content-lg-start"
-                  >
-                    <img width="20" src="./img/bluetick.png" alt="Included" />
-                    Monthly or annual
-                  </li>
-                  <li
-                    class="d-flex align-items-start gap-0 mb-2 justify-content-center justify-content-lg-start"
-                  >
-                    <img width="20" src="./img/bluetick.png" alt="Included" />
-                    30 days free trial(no credit card)
-                  </li>
-                </ul>
-                <div class="mt-4">
-                  <a
-                    href="./features.html"
-                    class="btn btn-primary btn-lg rounded-pill d-inline-flex align-items-center gap-2"
-                  >
-                    <img
-                      width="30"
-                      src="./img/whitedownload.png"
-                      alt="Download"
-                    />
-                    Download free trial
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+
+<!-- Pricing Section -->
+<section class="pricing">
+<h1>Pricing & Features</h1>
+<p class="subtitle">Choose the plan that fits your sales team</p>
+
+<div class="pricing-grid">
+<div class="card" *ngFor="let plan of plans" [class.highlight]="plan.highlight">
+<h2>{{ plan.name }}</h2>
+<div class="price">{{ plan.price }}<span *ngIf="plan.price !== 'Custom'">/month</span></div>
+<ul>
+<li *ngFor="let feature of plan.features">✔ {{ feature }}</li>
+</ul>
+<button>Get Started</button>
+</div>
+</div>
+</section>
+
+<!-- Hero Section -->
+<section class="hero-modern">
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1>Boost Your Sales Effortlessly</h1>
+      <p>
+        Sale Mobilizer helps your sales team manage leads, track progress, and
+        close deals faster all in one platform. Experience smarter sales today!
+      </p>
+      <a
+        href="https://salemobilizerstoragedev.z10.web.core.windows.net/"
+        class="download-btn"
+        target="_blank"
+      >
+        Download App
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Images Showcase Section -->
+<section class="images-showcase">
+  <h2>Explore the Power of Sale Mobilizer</h2>
+  <p>Explore key screens and features through these snapshots.</p>
+
+  <div class="image-grid">
+    <div class="image-box">
+      <img src="images/dashboard.png" alt="Dashboard View" />
+    </div>
+    <div class="image-box">
+      <img src="images/lead.png" alt="Leads Management" />
+    </div>
+    <div class="image-box">
+      <img src="images/analytics.png" alt="Analytics Screen" />
+    </div>
+    <div class="image-box">
+      <img src="images/mobiledevelopment.png" alt="Mobile App View" />
+    </div>
+  </div>
+</section>
+
+<!-- Feature Section -->
+<section class="features-intro">
+  <div class="intro-left">
+    <h1>Features Built for High-Performance Sales Teams</h1>
+    <p>
+      Sale Mobilizer empowers your sales force with smart tools,
+      real-time insights, and seamless mobility to close more deals faster.
+    </p>
+
+    <ul class="feature-list">
+      <li>✔ Real-time Sales Analytics</li>
+      <li>✔ Geo-location Field Tracking</li>
+      <li>✔ Smart Lead & Task Management</li>
+      <li>✔ Secure Cloud-based Access</li>
+    </ul>
+  </div>
+
+  <div class="intro-right">
+    <div class="stat">
+      <h2>3x</h2>
+      <span>Faster Conversions</span>
+    </div>
+    <div class="stat">
+      <h2>50%</h2>
+      <span>Higher Productivity</span>
+    </div>
+    <div class="stat">
+      <h2>24/7</h2>
+      <span>Sales Visibility</span>
+    </div>
+  </div>
+</section>
+
+
+<section class="stats-section">
+  <div class="stats-container">
+    <h2>Trusted by Teams Worldwide</h2>
+    <p>Sale Mobilizer delivers measurable results for sales teams everywhere.</p>
+
+    <div class="stats-grid">
+      <div class="stat-card" *ngFor="let stat of stats">
+        <h3>{{ stat.current }}+</h3>
+        <p>{{ stat.label }}</p>
       </div>
     </div>
-    <div class="container-fluid px-0">
-      <div class="feature-compare px-3 px-md-5 mb-3 text-center text-md-center">
-        <h2 class="text-center display-4 display-md-3">Feature comparison</h2>
-        <p class="pt-1 text-center fs-5 fs-md-4">
-          Find list of available features along with plugin extensions
-        </p>
-      </div>
+  </div>
+</section>
 
-      <div
-        class="row mx-0 border-bottom border-dark py-2 align-items-center bg-light"
-      >
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-2 fs-md-2 fw-normal ps-3 ps-md-4">Features</h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <h4 class="fs-2 fs-md-2 mb-0 fw-medium">Lite</h4>
-            </div>
-            <div class="col-6">
-              <h4 class="fs-2 fs-md-2 mb-0 fw-medium">Pro</h4>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="use-cases">
+  <h2>See Sale Mobilizer in Action</h2>
+  <p>Discover how teams around the world are boosting sales and productivity with Sale Mobilizer.</p>
 
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h5 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Number of products
-          </h5>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <p class="feature-lite-pro mb-0">Unlimited</p>
-            </div>
-            <div class="col-6">
-              <p class="feature-lite-pro mb-0">Unlimited</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h5 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Number of documents
-          </h5>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <p class="feature-lite-pro mb-0">Unlimited</p>
-            </div>
-            <div class="col-6">
-              <p class="feature-lite-pro mb-0">Unlimited</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4">Number of users</h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <p class="feature-lite-pro mb-0">Unlimited</p>
-            </div>
-            <div class="col-6">
-              <p class="feature-lite-pro mb-0">Unlimited</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Multiple computers using single database
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/crossred.webp"
-                alt="Not available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Printed or electronic receipts
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Inventory management
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Discounts
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Security
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Loyalty cards
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Credit payments
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Standard and Touch screen layout
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Custom payment types
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Promotions & Happy hour
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Tax exempt sale
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Reporting
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Support barcodes and weight barcodes
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Custom receipts
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Notes
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Stock control
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-0 border-bottom border-dark py-2 align-items-center">
-        <div class="col-6 col-md-6">
-          <h3 class="mb-0 fs-6 fw-normal ps-3 ps-md-4 feature-lite-pro">
-            Priority support
-          </h3>
-        </div>
-        <div class="col-6 col-md-6">
-          <div class="row text-center gx-0">
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/crossred.webp"
-                alt="Not available"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-6">
-              <img
-                width="14"
-                src="./img/green ticksingle.png"
-                alt="Available"
-                class="img-fluid"
-              />
-            </div>
-          </div>
-        </div>
+  <div class="use-case-grid">
+    <div class="use-case-card">
+      <img src="images/field.png" alt="Field Sales">
+      <div class="use-case-text">
+        <h3>Track Your Field Team</h3>
+        <p>Monitor your sales team’s activities in real-time, assign tasks, and ensure every lead is followed up efficiently.</p>
       </div>
     </div>
 
-    <div class="container-fluid px-0">
-      <div
-        class="mx-4 mx-md-5 my-4 my-md-5 border-bottom border-secondary pb-4"
-      >
-        <h1 class="fw-bold display-5">Plugins</h1>
-        <h3 class="fw-light fs-5">
-          For additional capabilities tailored to your business needs, you can
-          install optional plugins that extend functionality and help you get
-          even more from your point of sale system. All plugins are available
-          for both Aronium Lite and Aronium Pro.
-        </h3>
-        <p class="text-muted fs-6 fw-light mb-0">
-          * Some plugins are offered as a paid option and may require a license.
-          Paid plugins have their prices listed below.
-        </p>
-      </div>
-
-      <div
-        class="row mx-4 mx-md-5 my-4 my-md-5 border-bottom border-dark align-items-center"
-      >
-        <div class="col-md-8 py-3 py-md-4">
-          <a href="#" class="text-decoration-none fs-3">Expiration date</a>
-          <p class="text-muted fs-6 fw-light mb-0">
-            Track products' expiration date and print reports of expiring
-            products in a specified period.
-          </p>
-        </div>
-        <div class="col-md-4">
-          <div
-            class="d-flex justify-content-between align-items-center pe-md-5"
-          >
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div
-        class="row mx-4 mx-md-5 my-4 my-md-5 border-bottom border-dark align-items-center"
-      >
-        <div class="col-md-8 py-3 py-md-4">
-          <a href="#" class="text-decoration-none fs-3">Dual currency</a>
-          <p class="text-muted fs-6 fw-light mb-0">
-            Prints receipt total in a second currency of your choice.
-          </p>
-        </div>
-        <div class="col-md-4">
-          <div
-            class="d-flex justify-content-between align-items-center pe-md-5"
-          >
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div
-        class="row mx-4 mx-md-5 my-4 my-md-5 border-bottom border-dark align-items-center"
-      >
-        <div class="col-md-8 py-3 py-md-4">
-          <a href="#" class="text-decoration-none fs-3">Price lists</a>
-          <p class="text-muted fs-6 fw-light mb-0">
-            Assign different price list to cash registers or customers and
-            operate as a retail or wholesale.
-          </p>
-        </div>
-        <div class="col-md-4">
-          <div
-            class="d-flex justify-content-between align-items-center pe-md-5"
-          >
-            <div class="text-center tick-img">
-              <h4 class="fs-5 mb-0">$5</h4>
-              <p class="fs-6 mb-0">/ month</p>
-            </div>
-            <div class="text-center tick-img">
-              <h4 class="fs-5 mb-0">$5</h4>
-              <p class="fs-6 mb-0">/ month</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div
-        class="row mx-4 mx-md-5 my-4 my-md-5 border-bottom border-dark align-items-center"
-      >
-        <div class="col-md-8 py-3 py-md-4">
-          <a href="#" class="text-decoration-none fs-3">E-invoice in KSA</a>
-          <p class="text-muted fs-6 fw-light mb-0">
-            Implements Saudi Arabia electronic invoice requirements and prints
-            required QR code on simplified invoice.
-          </p>
-        </div>
-        <div class="col-md-4">
-          <div
-            class="d-flex justify-content-between align-items-center pe-md-5"
-          >
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div
-        class="row mx-4 mx-md-5 my-4 my-md-5 border-bottom border-dark align-items-center"
-      >
-        <div class="col-md-8 py-3 py-md-4">
-          <a href="#" class="text-decoration-none fs-3">Fatoora</a>
-          <p class="text-muted fs-6 fw-light mb-0">
-            Integrate Aronium with Fatoora to ensure compliance with ZATCA Phase
-            2 electronic invoicing requirements
-          </p>
-        </div>
-        <div class="col-md-4">
-          <div
-            class="d-flex justify-content-between align-items-center pe-md-5"
-          >
-            <div class="text-center tick-img">
-              <h4 class="fs-5 mb-0">$8</h4>
-              <p class="fs-6 mb-0">/ month</p>
-            </div>
-            <div class="text-center tick-img">
-              <h4 class="fs-5 mb-0">$8</h4>
-              <p class="fs-6 mb-0">/ month</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div
-        class="row mx-4 mx-md-5 my-4 my-md-5 border-bottom border-dark align-items-center"
-      >
-        <div class="col-md-8 py-3 py-md-4">
-          <a href="#" class="text-decoration-none fs-3">My logo</a>
-          <p class="text-muted fs-6 fw-light mb-0">
-            Add your company logo to a login screen.
-          </p>
-        </div>
-        <div class="col-md-4">
-          <div
-            class="d-flex justify-content-between align-items-center pe-md-5"
-          >
-            <div class="text-center tick-img">
-              <h4 class="fs-5 mb-0">$10</h4>
-              <p class="fs-6 mb-0">/ year</p>
-            </div>
-            <div class="text-center tick-img">
-              <h4 class="fs-5 mb-0">$10</h4>
-              <p class="fs-6 mb-0">/ year</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div
-        class="row mx-4 mx-md-5 my-4 my-md-5 border-bottom border-dark align-items-center"
-      >
-        <div class="col-md-8 py-3 py-md-4">
-          <a href="#" class="text-decoration-none fs-3">Print stations</a>
-          <p class="text-muted fs-6 fw-light mb-0">
-            Print kitchen and bar orders to different printers.
-          </p>
-        </div>
-        <div class="col-md-4">
-          <div
-            class="d-flex justify-content-between align-items-center pe-md-5"
-          >
-            <div class="text-center tick-img">
-              <h4 class="fs-5 mb-0">$5</h4>
-              <p class="fs-6 mb-0">/ month</p>
-            </div>
-            <div class="text-center tick-img">
-              <h4 class="fs-5 mb-0">$5</h4>
-              <p class="fs-6 mb-0">/ month</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div
-        class="row mx-4 mx-md-5 my-4 my-md-5 border-bottom border-dark align-items-center"
-      >
-        <div class="col-md-8 py-3 py-md-4">
-          <a href="#" class="text-decoration-none fs-3">Notes</a>
-          <p class="text-muted fs-6 fw-light mb-0">
-            Add notes after sale is closed and print them on receipt or invoice.
-          </p>
-        </div>
-        <div class="col-md-4">
-          <div
-            class="d-flex justify-content-between align-items-center pe-md-5"
-          >
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div
-        class="row mx-4 mx-md-5 my-4 my-md-5 border-bottom border-dark align-items-center"
-      >
-        <div class="col-md-8 py-3 py-md-4">
-          <a href="#" class="text-decoration-none fs-3">Named order</a>
-          <p class="text-muted fs-6 fw-light mb-0">
-            Give descriptive name to open orders and track in-store customers
-            easily.
-          </p>
-        </div>
-        <div class="col-md-4">
-          <div
-            class="d-flex justify-content-between align-items-center pe-md-5"
-          >
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div
-        class="row mx-4 mx-md-5 my-4 my-md-5 border-bottom border-dark align-items-center"
-      >
-        <div class="col-md-8 py-3 py-md-4">
-          <a href="#" class="text-decoration-none fs-3">Stock control</a>
-          <p class="text-muted fs-6 fw-light mb-0">
-            Get more control over your stock quantities with low stock warnings.
-          </p>
-        </div>
-        <div class="col-md-4">
-          <div
-            class="d-flex justify-content-between align-items-center pe-md-5"
-          >
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div
-        class="row mx-4 mx-md-5 my-4 my-md-5 border-bottom border-dark align-items-center"
-      >
-        <div class="col-md-8 py-3 py-md-4">
-          <a href="#" class="text-decoration-none fs-3">Email reporting</a>
-          <p class="text-muted fs-6 fw-light mb-0">
-            Schedule daily sales report to be sent automatically and delivered
-            to your email.
-          </p>
-        </div>
-        <div class="col-md-4">
-          <div
-            class="d-flex justify-content-between align-items-center pe-md-5"
-          >
-            <div class="text-center tick-img">
-              <h4 class="fs-5 mb-0">$30</h4>
-              <p class="fs-6 mb-0">/ year</p>
-            </div>
-            <div class="text-center tick-img">
-              <h4 class="fs-5 mb-0">$30</h4>
-              <p class="fs-6 mb-0">/ year</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mx-4 mx-md-5 my-4 my-md-5 align-items-center">
-        <div class="col-md-8 py-3 py-md-4">
-          <a href="#" class="text-decoration-none fs-3">MRP</a>
-          <p class="text-muted fs-6 fw-light mb-0">
-            Specify and print product's maximum retail price (MRP) in receipt
-            and invoice.
-          </p>
-        </div>
-        <div class="col-md-4">
-          <div
-            class="d-flex justify-content-between align-items-center pe-md-5"
-          >
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-            <div class="text-center tick-img">
-              <img width="20px" src="./img/green ticksingle.png" alt="" />
-            </div>
-          </div>
-        </div>
+    <div class="use-case-card">
+      <img src="images/smart.png" alt="Analytics Dashboard">
+      <div class="use-case-text">
+        <h3>Smart Analytics</h3>
+        <p>Gain actionable insights with visual dashboards that show performance, conversion rates, and pipeline health at a glance.</p>
       </div>
     </div>
 
-    
+    <div class="use-case-card">
+      <img src="images/work-on.png" alt="Mobile App View">
+      <div class="use-case-text">
+        <h3>Work On-the-Go</h3>
+        <p>Access leads, tasks, and updates from your mobile device empowering your team to stay productive anywhere, anytime.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Download Section -->
+<section class="download-section">
+  <h2>Download Sale Mobilizer</h2>
+  <p>Boost your sales productivity anytime, anywhere</p>
+  <a
+    href="https://salemobilizerstoragedev.z10.web.core.windows.net/"
+    target="_blank"
+    class="download-btn1"
+  >
+    Download App
+  </a>
+</section>
