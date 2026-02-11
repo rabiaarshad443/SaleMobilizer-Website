@@ -147,3 +147,156 @@
   letter-spacing: 0.06em;
   text-align: center;
 }
+
+/* Client Trust */
+.clients-trust {
+  padding: 90px 20px;
+  background: linear-gradient(180deg, #fcf5f5, #fcf0f9);
+}
+
+.clients-trust__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.clients-trust__header {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 60px;
+}
+
+.clients-trust__header h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.clients-trust__header p {
+  font-size: 1.05rem;
+  color: #64748b;
+}
+
+.clients-trust__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.trust-card {
+  background: red;
+  padding: 32px 26px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.trust-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.1);
+}
+
+.trust-card h4 {
+  font-size: 21px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.trust-card p {
+  font-size: 14px;
+  color: white;
+  line-height: 1.5;
+}
+
+/* Clients Modern Section */
+.clients-modern {
+  padding: 110px 20px;
+  background: #ffffff;
+}
+
+.clients-modern__container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.clients-modern__intro {
+  max-width: 760px;
+  margin-bottom: 80px;
+}
+
+.clients-modern__tag {
+  display: inline-block;
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+  color: red;
+  margin-bottom: 14px;
+  font-weight: bold;
+}
+
+.clients-modern__intro h2 {
+  font-size: 38px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 13px;
+}
+
+.clients-modern__intro p {
+  font-size: 1.1rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.clients-modern__list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px; 
+}
+
+.modern-item {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  align-items: flex-start;
+  padding: 20px 25px;          
+  border-radius: 12px;        
+  background-color: #fae7e7;   
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.modern-item:hover {
+  transform: translateY(-4px);
+}
+
+.modern-index {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #dc2626; 
+}
+
+.modern-text h4 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.modern-text p {
+  font-size: 1rem;
+  color: #475569;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .clients-modern__intro h2 {
+    font-size: 2.1rem;
+  }
+
+  .modern-item {
+    grid-template-columns: 50px 1fr;
+    padding: 15px 20px;
+  }
+
+  .modern-index {
+    font-size: 1.5rem;
+  }
+}

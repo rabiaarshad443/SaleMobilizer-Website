@@ -1145,3 +1145,417 @@ body {
     max-width: 300px;
   }
 }
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+  body {
+    padding-top: 60px;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .hero-btn1, .hero-btn2 {
+    padding: 8px 35px;
+    font-size: 14px;
+  }
+
+  .why-title {
+    font-size: 2rem;
+  }
+
+  .features {
+    padding: 0px 40px;
+    gap: 30px;
+  }
+
+  .analytics h1 {
+    font-size: 32px;
+  }
+
+  .dashboard-image img {
+    height: auto;
+    max-width: 100%;
+  }
+
+  .testimonials h2 {
+    font-size: 32px;
+  }
+
+  .cards-wrapper {
+    gap: 30px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 450px;
+  }
+
+  .screenshots-heading {
+    font-size: 28px;
+  }
+
+  .modal-close {
+    right: 20px;
+    top: 20px;
+  }
+
+  .modal-prev {
+    left: 20px;
+  }
+
+  .modal-next {
+    right: 20px;
+  }
+
+  .modal-content {
+    max-width: 85%;
+    max-height: 80%;
+  }
+
+  .win-card img {
+    width: 100%;
+    max-width: 998px;
+  }
+
+  .trusted-section h2 {
+    font-size: 32px;
+  }
+
+  .cta-section h2 {
+    font-size: 32px;
+  }
+
+  .title1 {
+    font-size: 32px;
+  }
+
+  .office-img {
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-sale {
+    min-height: 50vh;
+    padding: 20px 15px 60px;
+  }
+
+  .hero-title {
+    font-size: 1.8rem;
+    margin-top: 2%;
+  }
+
+  .hero-subtitle {
+    font-size: 0.8rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero-btn1, .hero-btn2 {
+    width: 100%;
+    max-width: 280px;
+    padding: 10px 30px;
+  }
+
+  .why-section {
+    padding: 50px 0;
+  }
+
+  .why-title {
+    font-size: 1.75rem;
+  }
+
+  .why-desc {
+    font-size: 0.95rem;
+  }
+
+  .product-section {
+    padding: 40px 20px;
+  }
+
+  .subtitle {
+    font-size: 17px;
+  }
+
+  .video-wrapper {
+    width: 100%;
+  }
+
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .hero .hero-title {
+    font-size: 24px;
+  }
+
+  .hero .brand {
+    font-size: 16px;
+  }
+
+  .features {
+    padding: 0px 20px;
+  }
+
+  .feature-item {
+    padding: 15px;
+  }
+
+  .screenshots-section {
+    padding: 40px 20px;
+  }
+
+  .screenshots-heading {
+    font-size: 24px;
+  }
+
+  .screenshots-label {
+    font-size: 16px;
+  }
+
+  .screenshots-text {
+    font-size: 14px;
+  }
+
+  .screenshot-card {
+    height: 180px;
+  }
+
+  .analytics {
+    padding: 40px 15px;
+  }
+
+  .analytics h1 {
+    font-size: 26px;
+  }
+
+  .desc {
+    font-size: 14px;
+  }
+
+  .testimonials {
+    padding: 50px 15px;
+  }
+
+  .testimonials h2 {
+    font-size: 26px;
+  }
+
+  .small-title {
+    font-size: 16px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+  }
+
+  .slider-container {
+    flex-direction: column;
+  }
+
+  .cards-wrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .nav {
+    font-size: 24px;
+  }
+
+  .trusted-section {
+    padding: 40px 15px;
+  }
+
+  .trusted-section h2 {
+    font-size: 26px;
+  }
+
+  .trusted-section p {
+    font-size: 14px;
+  }
+
+  .stat-card {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .cta-section {
+    padding: 60px 15px;
+  }
+
+  .cta-section h2 {
+    font-size: 26px;
+  }
+
+  .cta-section p {
+    font-size: 14px;
+  }
+
+  .cta-btn {
+    padding: 12px 30px;
+    font-size: 14px;
+  }
+
+  .windows-section {
+    padding: 50px 15px;
+  }
+
+  .windows-section h2 {
+    font-size: 26px;
+  }
+
+  .windows-section p {
+    font-size: 14px;
+  }
+
+  .download-section {
+    padding: 60px 15px;
+  }
+
+  .title1 {
+    font-size: 26px;
+  }
+
+  .subtitle1 {
+    font-size: 14px;
+  }
+
+  .download-btn {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 1.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.75rem;
+  }
+
+  .hero-btn1, .hero-btn2 {
+    padding: 8px 25px;
+    font-size: 13px;
+  }
+
+  .why-title {
+    font-size: 1.5rem;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+
+  .hero .hero-title {
+    font-size: 20px;
+  }
+
+  .feature-title {
+    font-size: 15px;
+  }
+
+  .feature-description {
+    font-size: 13px;
+  }
+
+  .screenshot-card {
+    height: 150px;
+  }
+
+  .screenshots-wrapper {
+    gap: 15px;
+  }
+
+  .analytics h1 {
+    font-size: 22px;
+  }
+
+  .testimonials h2 {
+    font-size: 22px;
+  }
+
+  .card p {
+    font-size: 14px;
+  }
+
+  .trusted-section h2 {
+    font-size: 22px;
+  }
+
+  .stat-card h3 {
+    font-size: 24px;
+  }
+
+  .cta-section h2 {
+    font-size: 22px;
+  }
+
+  .windows-section h2 {
+    font-size: 22px;
+  }
+
+  .title1 {
+    font-size: 22px;
+  }
+
+  .connect-left h2 {
+    font-size: 22px;
+  }
+
+  .connect-left p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 1.3rem;
+  }
+
+  .hero-buttons {
+    width: 100%;
+  }
+
+  .hero-btn1, .hero-btn2 {
+    max-width: 100%;
+  }
+
+  .analytics h1,
+  .testimonials h2,
+  .trusted-section h2,
+  .cta-section h2,
+  .windows-section h2,
+  .title1,
+  .connect-left h2 {
+    font-size: 20px;
+  }
+
+  .modal-nav {
+    width: 40px;
+    height: 40px;
+    font-size: 30px;
+  }
+
+  .modal-close {
+    font-size: 30px;
+  }
+}
