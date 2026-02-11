@@ -1,38 +1,38 @@
 .mini-banner {
-    background: transparent; 
-    color: red; 
+    background: transparent;
+    color: red;
     text-align: center;
     padding: 30px 20px;
     border-radius: 10px;
     margin-bottom: 10px;
-    box-shadow: none; 
+    box-shadow: none;
     margin-top: 2%;
 }
 
 .mini-banner h4 {
     font-size: 3rem;
-    font-weight: bold; 
+    font-weight: bold;
     margin-bottom: 10px;
 }
 
 .mini-banner h4 {
     font-size: 3rem;
-    font-weight: bold; 
+    font-weight: bold;
     margin-bottom: 10px;
 }
 
 .mini-banner h4 span {
     background: linear-gradient(45deg, #e30613, #000000);
-    background-clip: text;           
-    -webkit-background-clip: text;   
+    background-clip: text;
+    -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
 .mini-banner .banner-btn {
     display: inline-block;
-    background: linear-gradient(45deg, red, #494949); 
-    color: white; 
-    padding: 12px 30px; 
+    background: linear-gradient(45deg, red, #494949);
+    color: white;
+    padding: 12px 30px;
     border-radius: 50px;
     font-weight: bold;
     font-size: 1rem;
@@ -42,32 +42,7 @@
 }
 
 .mini-banner .banner-btn:hover {
-    background: #c10510; 
-    transform: translateY(-2px);
-}
-
-/* -- About Section -- */
-.about-section {
-    background: #ffffff;
-    margin-top: -37px;
-    padding: 100px 0;
-}
-
-.mini-banner .banner-btn {
-    display: inline-block;
-    background: linear-gradient(45deg, red, #494949); 
-    color: white; 
-    padding: 12px 30px; 
-    border-radius: 50px;
-    font-weight: bold;
-    font-size: 1rem;
-    text-decoration: none;
-    transition: all 0.3s ease;
-    margin-top: 2%;
-}
-
-.mini-banner .banner-btn:hover {
-    background: #c10510; 
+    background: #c10510;
     transform: translateY(-2px);
 }
 
@@ -220,11 +195,13 @@
 .mission-section .text-content {
     padding: 20px 0;
 }
+
 .mission-section .feature-list {
     list-style: none;
     padding: 0;
     margin: 0;
 }
+
 .mission-section .feature-list {
     list-style: none;
     padding: 0;
@@ -241,7 +218,7 @@
     background: #ffffff;
     border-radius: 12px;
     border-left: 4px solid red;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
     transition: all 0.3s ease;
 }
 
@@ -367,13 +344,8 @@
     border-radius: 20px;
     overflow: hidden;
     transition: transform 0.4s ease, box-shadow 0.4s ease;
-}
-
-.vision-section .image-box1 img {
-    width: 450px;
-    height: 400px;
-    display: block;
-    transition: transform 0.4s ease;
+    margin-right: 140px;
+    height: 450px;
 }
 
 .vision-section .image-box1:hover img {
@@ -388,7 +360,7 @@
 .vision-section .content-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 80px;
+    gap: 60px;
     align-items: center;
 }
 
@@ -433,7 +405,7 @@
     border-left: 4px solid red;
     font-size: 0.95rem;
     line-height: 1.6;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
     transition: all 0.3s ease;
 }
 
@@ -448,7 +420,7 @@
     border-left: 4px solid red;
     font-size: 0.95rem;
     line-height: 1.6;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
     transition: all 0.3s ease;
 }
 
@@ -594,9 +566,11 @@
     0% {
         transform: scale(1);
     }
+
     50% {
         transform: scale(1.12);
     }
+
     100% {
         transform: scale(1);
     }
@@ -619,78 +593,81 @@
     .choose-section .features-grid {
         grid-template-columns: repeat(3, 1fr);
     }
-.choose-section .feature-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 5px;
-    background: linear-gradient(90deg, #e30613 0%, #ff4757 100%);
-    transform: scaleX(0);
-    transition: transform 0.4s ease;
-}
 
-.choose-section .feature-card:hover::before {
-    transform: scaleX(1);
-}
-
-.choose-section .feature-card:hover {
-    transform: translateY(-15px);
-    box-shadow: 0 15px 40px rgba(227, 6, 19, 0.2);
-    border-color: red;
-}
-
-.choose-section .feature-card i {
-    font-size: 3.2rem;
-    color: red;
-    margin-bottom: 25px;
-    display: inline-block;
-    animation: iconPulse 2.8s ease-in-out infinite;
-    transition: all 0.4s ease;
-}
-
-.choose-section .feature-card:hover i {
-    transform: scale(1.25) rotate(5deg);
-    color: #e30613;
-}
-
-@keyframes iconPulse {
-    0% {
-        transform: scale(1);
+    .choose-section .feature-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 5px;
+        background: linear-gradient(90deg, #e30613 0%, #ff4757 100%);
+        transform: scaleX(0);
+        transition: transform 0.4s ease;
     }
-    50% {
-        transform: scale(1.12);
-    }
-    100% {
-        transform: scale(1);
-    }
-}
 
-.choose-section .feature-card h4 {
-    font-size: 1.2rem;
-    margin-bottom: 20px;
-    color: #222;
-    font-weight: 700;
-}
-
-.choose-section .feature-card p {
-    color: #666;
-    font-size: 0.95rem;
-    line-height: 1.7;
-}
-
-@media (max-width: 1200px) {
-    .choose-section .features-grid {
-        grid-template-columns: repeat(3, 1fr);
+    .choose-section .feature-card:hover::before {
+        transform: scaleX(1);
     }
-}
 
-@media (max-width: 768px) {
-    .choose-section .features-grid {
-        grid-template-columns: repeat(2, 1fr);
+    .choose-section .feature-card:hover {
+        transform: translateY(-15px);
+        box-shadow: 0 15px 40px rgba(227, 6, 19, 0.2);
+        border-color: red;
     }
-}
+
+    .choose-section .feature-card i {
+        font-size: 3.2rem;
+        color: red;
+        margin-bottom: 25px;
+        display: inline-block;
+        animation: iconPulse 2.8s ease-in-out infinite;
+        transition: all 0.4s ease;
+    }
+
+    .choose-section .feature-card:hover i {
+        transform: scale(1.25) rotate(5deg);
+        color: #e30613;
+    }
+
+    @keyframes iconPulse {
+        0% {
+            transform: scale(1);
+        }
+
+        50% {
+            transform: scale(1.12);
+        }
+
+        100% {
+            transform: scale(1);
+        }
+    }
+
+    .choose-section .feature-card h4 {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+        color: #222;
+        font-weight: 700;
+    }
+
+    .choose-section .feature-card p {
+        color: #666;
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
+    @media (max-width: 1200px) {
+        .choose-section .features-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    @media (max-width: 768px) {
+        .choose-section .features-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
 }
 
 @media (max-width: 480px) {
@@ -780,76 +757,614 @@
 
 .commitment-section .text-content p:last-child {
     margin-bottom: 0;
-.commitment-section .text-content p {
-    margin-bottom: 25px;
-    font-size: 1rem;
-    color: #000;
-    text-align: justify;
-}
 
-.commitment-section .text-content p:last-child {
-    margin-bottom: 0;
-}
-
-@media (max-width: 768px) {
-    .commitment-section .content-grid {
-        grid-template-columns: 1fr;
+    .commitment-section .text-content p {
+        margin-bottom: 25px;
+        font-size: 1rem;
+        color: #000;
+        text-align: justify;
     }
 
-    .commitment-section .image-content,
-    .commitment-section .text-content {
-        order: unset;
+    .commitment-section .text-content p:last-child {
+        margin-bottom: 0;
     }
-}
+
+    @media (max-width: 768px) {
+        .commitment-section .content-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .commitment-section .image-content,
+        .commitment-section .text-content {
+            order: unset;
+        }
+    }
 }
 
 /* -- CTA Section -- */
 .cta-section {
-  background-color: red; 
-  color: #ffffff; 
-  padding: 60px 20px;
-  text-align: center;
-  font-family: 'Arial', sans-serif;
-  margin-top: 4%;
-  margin-bottom: 4%;
+    background-color: red;
+    color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    margin-top: 4%;
+    margin-bottom: 4%;
 }
 
 .cta-section .container {
-  max-width: 800px;
-  margin: 0 auto;
+    max-width: 800px;
+    margin: 0 auto;
 }
 
 .cta-section h3 {
-  font-size: 2rem;
-  margin-bottom: 20px;
-  font-weight: bold;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: bold;
 }
 
 .cta-section p {
-  font-size: 1rem;
-  line-height: 1.6;
-  margin-bottom: 30px;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
 }
 
 .cta-section .highlight {
-  font-weight: bold;
-  color: #ffffff;
+    font-weight: bold;
+    color: #ffffff;
 }
 
 .cta-section .cta-button {
-  background-color: #ffffff; 
-  color: #ff0000; 
-  border: 2px solid #ffffff;
-  padding: 12px 30px;
-  font-size: 1rem;
-  font-weight: bold;
-  cursor: pointer;
-  border-radius: 40px;
-  transition: all 0.3s ease;
+    background-color: #ffffff;
+    color: #ff0000;
+    border: 2px solid #ffffff;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 40px;
+    transition: all 0.3s ease;
 }
 
 .cta-section .cta-button:hover {
-  background-color: #ff0000; 
-  color: #ffffff; 
-  border: 2px solid #ffffff;
+    background-color: #ff0000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+@media (max-width: 992px) {
+
+    .mini-banner h4 {
+        font-size: 2.5rem;
+    }
+
+    .mini-banner .banner-btn {
+        padding: 10px 25px;
+        font-size: 0.95rem;
+    }
+
+    .about-section {
+        padding: 70px 0;
+    }
+
+    .about-section .content-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .about-section .image-box img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+    }
+
+    .mission-section .content-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .mission-section .image-box img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .mission-section .feature-list li {
+        padding: 12px 15px;
+        font-size: 0.95rem;
+    }
+
+    .vision-section {
+        padding: 70px 0;
+    }
+
+    .vision-section .content-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .vision-section .image-box1 img {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+    }
+
+    .offer-section {
+        padding: 70px 0;
+    }
+
+    .offer-section .image-box img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .choose-section {
+        padding: 70px 0 60px 0;
+    }
+
+    .choose-section .section-title {
+        font-size: 1.8rem;
+    }
+
+    .choose-section .features-grid {
+        gap: 25px;
+    }
+
+    .choose-section .feature-card {
+        padding: 35px 25px;
+    }
+
+    .choose-section .feature-card i {
+        font-size: 2.8rem;
+    }
+
+    .commitment-section {
+        padding: 70px 0;
+    }
+
+    .commitment-section .content-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .commitment-section .image-box img {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+    }
+
+    .cta-section h3 {
+        font-size: 1.8rem;
+    }
+
+    .cta-section p {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .mini-banner {
+        padding: 25px 15px;
+    }
+
+    .mini-banner h4 {
+        font-size: 2rem;
+    }
+
+    .mini-banner .banner-btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .about-section {
+        padding: 50px 0;
+    }
+
+    .about-section .section-title {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
+    .about-section .subsection-title {
+        font-size: 1.1rem;
+    }
+
+    .about-section .content-grid {
+        gap: 40px;
+    }
+
+    .about-section .text-content {
+        padding: 15px 0;
+    }
+
+    .about-section .text-content p {
+        font-size: 0.95rem;
+        text-align: left;
+    }
+
+    .about-section .image-content {
+        order: -1;
+    }
+
+    .mission-section {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .mission-section .section-title {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
+    .mission-section .content-grid {
+        gap: 40px;
+    }
+
+    .mission-section .text-content {
+        padding: 15px 0;
+    }
+
+    .mission-section .text-content p {
+        font-size: 0.95rem;
+        text-align: left;
+    }
+
+    .mission-section .feature-list li {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+
+    .mission-section .feature-list li i {
+        font-size: 1.2rem;
+        margin-right: 12px;
+    }
+
+    .vision-section {
+        padding: 50px 0;
+    }
+
+    .vision-section .section-title {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
+    .vision-section .content-grid {
+        gap: 40px;
+    }
+
+    .vision-section .text-content {
+        padding: 15px 0;
+    }
+
+    .vision-section .text-content p {
+        font-size: 0.95rem;
+        text-align: left;
+    }
+
+    .vision-section .image-content {
+        order: -1;
+    }
+
+    .offer-section {
+        padding: 50px 0;
+    }
+
+    .offer-section .section-title {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
+    .offer-section .content-grid {
+        gap: 40px;
+    }
+
+    .offer-section .feature-list li {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+
+    .offer-section .feature-list li i {
+        font-size: 1.1rem;
+    }
+
+    .choose-section {
+        padding: 50px 0 40px 0;
+    }
+
+    .choose-section .section-title {
+        font-size: 1.5rem;
+    }
+
+    .choose-section .features-grid {
+        gap: 20px;
+    }
+
+    .choose-section .feature-card {
+        padding: 30px 20px;
+    }
+
+    .choose-section .feature-card i {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+    }
+
+    .choose-section .feature-card h4 {
+        font-size: 1.1rem;
+    }
+
+    .choose-section .feature-card p {
+        font-size: 0.9rem;
+    }
+
+    .commitment-section {
+        padding: 50px 0;
+    }
+
+    .commitment-section .section-title {
+        font-size: 1.3rem;
+    }
+
+    .commitment-section .content-grid {
+        gap: 30px;
+    }
+
+    .commitment-section .text-content {
+        padding: 15px 0;
+    }
+
+    .commitment-section .text-content p {
+        font-size: 0.95rem;
+        text-align: left;
+    }
+
+    .cta-section {
+        padding: 50px 15px;
+    }
+
+    .cta-section h3 {
+        font-size: 1.5rem;
+    }
+
+    .cta-section p {
+        font-size: 0.9rem;
+    }
+
+    .cta-section .cta-button {
+        padding: 10px 25px;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .mini-banner h4 {
+        font-size: 1.6rem;
+    }
+
+    .mini-banner .banner-btn {
+        padding: 8px 18px;
+        font-size: 0.85rem;
+    }
+
+    
+    .about-section {
+        padding: 40px 0;
+    }
+
+    .about-section .section-title {
+        font-size: 1.2rem;
+    }
+
+    .about-section .subsection-title {
+        font-size: 1rem;
+    }
+
+    .about-section .content-grid {
+        gap: 30px;
+    }
+
+    .about-section .text-content p {
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+    }
+
+
+    .mission-section {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .mission-section .section-title {
+        font-size: 1.2rem;
+    }
+
+    .mission-section .content-grid {
+        gap: 30px;
+    }
+
+    .mission-section .text-content p {
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+    }
+
+    .mission-section .feature-list li {
+        padding: 8px 10px;
+        font-size: 0.85rem;
+    }
+
+    .mission-section .feature-list li i {
+        font-size: 1.1rem;
+        margin-right: 10px;
+    }
+
+
+    .vision-section {
+        padding: 40px 0;
+    }
+
+    .vision-section .section-title {
+        font-size: 1.2rem;
+    }
+
+    .vision-section .content-grid {
+        gap: 30px;
+    }
+
+    .vision-section .text-content p {
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+    }
+
+   
+    .offer-section {
+        padding: 40px 0;
+    }
+
+    .offer-section .section-title {
+        font-size: 1.2rem;
+    }
+
+    .offer-section .content-grid {
+        gap: 30px;
+    }
+
+    .offer-section .feature-list li {
+        padding: 8px 10px;
+        font-size: 0.85rem;
+    }
+
+    .offer-section .feature-list li i {
+        font-size: 1rem;
+    }
+
+   
+    .choose-section {
+        padding: 40px 0 30px 0;
+    }
+
+    .choose-section .section-title {
+        font-size: 1.3rem;
+        margin-bottom: 30px;
+    }
+
+    .choose-section .features-grid {
+        gap: 15px;
+    }
+
+    .choose-section .feature-card {
+        padding: 25px 15px;
+    }
+
+    .choose-section .feature-card i {
+        font-size: 2.2rem;
+        margin-bottom: 15px;
+    }
+
+    .choose-section .feature-card h4 {
+        font-size: 1rem;
+        margin-bottom: 15px;
+    }
+
+    .choose-section .feature-card p {
+        font-size: 0.85rem;
+    }
+
+    
+    .commitment-section {
+        padding: 40px 0;
+    }
+
+    .commitment-section .section-title {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+
+    .commitment-section .content-grid {
+        gap: 25px;
+    }
+
+    .commitment-section .text-content p {
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+    }
+
+    
+    .cta-section {
+        padding: 40px 10px;
+    }
+
+    .cta-section h3 {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+    }
+
+    .cta-section p {
+        font-size: 0.85rem;
+        margin-bottom: 25px;
+    }
+
+    .cta-section .cta-button {
+        padding: 8px 20px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .mini-banner h4 {
+        font-size: 1.4rem;
+    }
+
+    .about-section .section-title,
+    .mission-section .section-title,
+    .vision-section .section-title,
+    .offer-section .section-title,
+    .commitment-section .section-title {
+        font-size: 1.1rem;
+    }
+
+    .choose-section .section-title {
+        font-size: 1.2rem;
+    }
+
+    .choose-section .feature-card {
+        padding: 20px 12px;
+    }
+
+    .choose-section .feature-card i {
+        font-size: 2rem;
+    }
+
+    .cta-section h3 {
+        font-size: 1.2rem;
+    }
+
+    .cta-section .cta-button {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .about-section .image-box img,
+    .mission-section .image-box img,
+    .vision-section .image-box1 img,
+    .offer-section .image-box img,
+    .commitment-section .image-box img {
+        border-radius: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .about-section .content-grid,
+    .mission-section .content-grid,
+    .vision-section .content-grid,
+    .offer-section .content-grid,
+    .commitment-section .content-grid {
+        padding: 0 15px;
+    }
+
+    .choose-section .features-grid {
+        padding: 0 15px;
+    }
 }
