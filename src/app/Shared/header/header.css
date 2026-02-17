@@ -4,6 +4,14 @@
   height: auto; 
 }
 
+/* .navbar {
+  background: transparent;
+  position: absolute;
+  width: 100%;
+  z-index: 10;
+} */
+
+
 @media (min-width: 1200px) {
   .navbar-nav .nav-item.me-lg-5 {
     margin-right: 3rem !important;

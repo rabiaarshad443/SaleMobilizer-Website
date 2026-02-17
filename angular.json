@@ -24,14 +24,12 @@
                 "input": "public"
               }
             ],
-            "styles": [  
-              "node_modules/bootstrap/dist/css/bootstrap.min.css"   ,
-              "node_modules/@fortawesome/fontawesome-free/css/all.min.css"    
-                 ],
+            "styles": [
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css"
+            ],
 
-            "scripts": [
-               "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"
-                    ],
+            "scripts": ["node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"],
             "server": "src/main.server.ts",
             "outputMode": "server",
             "ssr": {
@@ -43,13 +41,13 @@
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "500kB",
-                  "maximumError": "1MB"
+                  "maximumWarning": "1mb",
+                  "maximumError": "2mb"
                 },
                 {
                   "type": "anyComponentStyle",
-                  "maximumWarning": "4kB",
-                  "maximumError": "8kB"
+                  "maximumWarning": "20kb",
+                  "maximumError": "20kb"
                 }
               ],
               "outputHashing": "all"

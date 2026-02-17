@@ -717,12 +717,6 @@
     width: 100%;
 }
 
-.commitment-section .image-box img {
-    width: 450px;
-    height: 400px;
-    display: block;
-    transition: transform 0.4s ease;
-}
 
 .commitment-section .image-box img {
     width: 450px;
@@ -758,15 +752,6 @@
 .commitment-section .text-content p:last-child {
     margin-bottom: 0;
 
-    .commitment-section .text-content p {
-        margin-bottom: 25px;
-        font-size: 1rem;
-        color: #000;
-        text-align: justify;
-    }
-
-    .commitment-section .text-content p:last-child {
-        margin-bottom: 0;
     }
 
     @media (max-width: 768px) {
@@ -779,7 +764,7 @@
             order: unset;
         }
     }
-}
+
 
 /* -- CTA Section -- */
 .cta-section {
